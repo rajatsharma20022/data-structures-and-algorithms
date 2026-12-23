@@ -100,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/rajatsharma20022/data-structures-and-algorithms/tree/master/0002-add-two-numbers) |
+| [0009-palindrome-number](https://github.com/rajatsharma20022/data-structures-and-algorithms/tree/master/0009-palindrome-number) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/rajatsharma20022/data-structures-and-algorithms/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Binary Search
 |  |
